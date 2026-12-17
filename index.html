@@ -431,6 +431,22 @@
       <span style="font-size:0.75rem;font-weight:400;color:var(--text-muted);margin-left:auto;">* indicates equal contribution</span>
     </h2>
     <div class="pub-item">
+      <div class="pub-thumb"><img src="https://arxiv.org/html/2609.39382v1/skillfm_motivation.png" alt="SkillFM" /></div>
+      <div class="pub-content">
+        <h4>SkillFM: Generating Skills for LLM Agents via Latent Flow Matching</h4>
+        <div class="pub-authors">Zuming Zhang*, <strong>Jie He</strong>*, Yizhe Zhang, Jeff Z. Pan </div>
+        <div class="pub-meta">
+          <span class="pub-venue">ICLR 2027</span>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/2609.39382" class="pub-link" target="_blank">[paper]</a>
+            <a href="https://github.com/lulushang999/SkillFM" class="pub-link" target="_blank">[code]</a>
+          </div>
+        </div>
+        <button class="toggle-abstract" onclick="toggleAbstract(this)">▶ Show abstract</button>
+        <div class="pub-abstract">Textual skills provide reusable guidance for large language model agents, but existing approaches often rely on manually curated skill banks or reinforcement learning with indirect and delayed feedback. We introduce SkillFM (Skill Flow Matching), a generative framework that synthesizes task-conditioned textual skills directly without test-time skill retrieval. Our framework combines a codec for encoding and reconstructing textual skills in a continuous latent space with a conditional flow model trained using improved MeanFlow. At inference time, the learned velocity field enables single-step latent sampling, and an LLM-based decoder converts the sampled representation into textual guidance for a frozen downstream agent. We evaluate the framework on embodied tasks, question answering, and web shopping. On ALFWorld and Search-QA, our method achieves the best overall performance among the compared vector-based skill approaches. Our analyses further demonstrate that latent skill generation is an effective alternative to retrieval-based skill augmentation. </div>
+      </div>
+    </div>
+    <div class="pub-item">
           <div class="pub-thumb"><img src="images/tiresrag.png" alt="MintQA" /></div>
           <div class="pub-content">
             <h4>From Sufficiency to Reflection: Reinforcement-Guided Thinking Quality in Retrieval-Augmented Reasoning for LLMs</h4>
